@@ -1,2 +1,2 @@
 # Enterprise-Application-Learning
-The Repo is full of Enterprise Application Learning Path by using Spring and Spring Boot
+This Repo is fully of Enterprise Application Learning Path by using Spring and Spring Boot
