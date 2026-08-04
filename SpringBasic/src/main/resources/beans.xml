@@ -7,6 +7,8 @@
     <!-- bean definitions here -->
     <bean id="st1" class="org.example.Student">
     </bean>
-    <bean id="t1" class="org.example.Teacher" >
+    <bean class="org.example.Teacher" >
     </bean>
+<!--    <bean class="org.example.Roll">-->
+<!--    </bean>-->
 </beans>
