@@ -11,8 +11,9 @@ public class App
         ApplicationContext context = new ClassPathXmlApplicationContext("beans.xml");
         Student student = context.getBean(Student.class);
         Teacher bean = context.getBean(Teacher.class);
-        bean.shoeTeacher();
+        bean.showRoll();
         student.show();
+        bean.showTeacher();
         System.out.println( "Hello World!" );
     }
 }
